@@ -22,6 +22,19 @@ namespace C50_GSat_Basics04
 
 
             #endregion
+
+            #region Question3
+            //Write a method called PrintWelcomeMessage that takes no parameters and prints
+            //    "Welcome to the Library!".Call it from Main.
+            static  void PrintWelcomeMessage()
+            {
+                Console.WriteLine("Welcome to the Library!");
+
+            }
+            PrintWelcomeMessage();
+            #endregion
+
+
         }
     }
 }
