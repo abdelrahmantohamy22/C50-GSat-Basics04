@@ -1,5 +1,4 @@
-﻿using System.Drawing;
-using System.Security.Cryptography.X509Certificates;
+﻿using System.Security.Cryptography.X509Certificates;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
@@ -101,13 +100,10 @@ namespace C50_GSat_Basics04
 
             static void ReplaceArray(ref double[]prices)
             {
-                prices= new double[] { 15.0, 12.5, 10.0 };
-
+                prices = new double[] { 15.0, 12.5, 10.0 };
             }
             ReplaceArray(ref prices);
             Console.WriteLine(prices.Length);
-           
-           
             #endregion
 
 
