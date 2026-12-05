@@ -1,4 +1,5 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.Security.Cryptography.X509Certificates;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
 {
@@ -60,6 +61,16 @@ namespace C50_GSat_Basics04
 
 
 
+            #endregion
+
+            #region Question6
+            static void ApplyDiscount(double[] prices)
+            {
+                prices[0] -= 5.0;
+            }
+            double[] price = { 25.5, 40.0 };
+            ApplyDiscount(price);
+            Console.WriteLine(price[0]);
             #endregion
 
 
