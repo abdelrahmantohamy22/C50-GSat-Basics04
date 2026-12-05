@@ -105,7 +105,33 @@ namespace C50_GSat_Basics04
             ReplaceArray(ref prices);
             Console.WriteLine(prices.Length);
             #endregion
+            #region Question9
+            //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+            //    price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
+            //    2and print the price if found
+            static bool TryGetPrice(string title, out double pricess)
+            {
+                if (title == "Clean Code")
+                {
+                    pricess = 25.5;
+                    return true;
+                }
+                else
+                {
+                    pricess = 0;
+                    return false;
+                }
 
+            }
+            double pricess;
+
+            if (TryGetPrice("Clean Code", out pricess))
+            {
+                Console.WriteLine(pricess);
+            }
+
+
+            #endregion
 
         }
     }
