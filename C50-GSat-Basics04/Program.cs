@@ -53,10 +53,10 @@ namespace C50_GSat_Basics04
             static void AddBonusPages(int pages)
             {
                 pages += 50;
-                Console.WriteLine("Total pages after bonus: " + pages);
+                Console.WriteLine(  pages);
             };
-            
-            AddBonusPages(400);
+            int pages = 400;
+            AddBonusPages(pages);
             Console.WriteLine(AddBonusPages);
 
 
@@ -64,6 +64,9 @@ namespace C50_GSat_Basics04
             #endregion
 
             #region Question6
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].Call it
+            //    with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
+            //    see, and why
             static void ApplyDiscount(double[] prices)
             {
                 prices[0] -= 5.0;
@@ -71,6 +74,23 @@ namespace C50_GSat_Basics04
             double[] price = { 25.5, 40.0 };
             ApplyDiscount(price);
             Console.WriteLine(price[0]);
+            #endregion
+
+            #region Question 7
+            //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+            //    Call it and print pages afterward. How is the result different from question 5 ?
+            static void AddBonusPagesByRef(ref int pages)
+            {
+                pages += 50;
+            }
+            int pagess = 400;
+            AddBonusPagesByRef(ref pagess);
+            Console.WriteLine(pagess);
+
+
+
+
+
             #endregion
 
 
