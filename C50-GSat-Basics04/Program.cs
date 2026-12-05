@@ -1,4 +1,5 @@
-﻿using System.Security.Cryptography.X509Certificates;
+﻿using System.Drawing;
+using System.Security.Cryptography.X509Certificates;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
@@ -93,7 +94,21 @@ namespace C50_GSat_Basics04
 
             #endregion
 
+            #region Question 8 
+            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+            //    new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
+            //    afterward.
 
+            static void ReplaceArray(ref double[]prices)
+            {
+                prices= new double[] { 15.0, 12.5, 10.0 };
+
+            }
+            ReplaceArray(ref prices);
+            Console.WriteLine(prices.Length);
+           
+           
+            #endregion
 
 
         }
